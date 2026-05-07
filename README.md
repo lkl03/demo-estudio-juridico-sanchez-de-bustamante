@@ -1,2 +1,7 @@
-# demo-estudio-juridico-sanchez-de-bustamante
-Demo web para Estudio Jurídico Sánchez de Bustamante — diseñada por eterlab.
+# Estudio Jurídico Sánchez de Bustamante
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
